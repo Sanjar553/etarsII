@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Brawl Arena - Skinlar va Super Rejimlar</title>
+    <title>Brawl starsni eshitganmisiz? EstoniC sizga shundayiga o'xshash Etarsni taqdim etdi. O'ynang,yuting va yutqazing!</title>
     <!-- Tailwind CSS modern UI uchun -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -59,15 +59,15 @@
                         <div class="grid grid-cols-3 gap-3">
                             <button onclick="selectBrawler('colt')" id="b-colt" class="brawler-card-btn p-3 rounded-2xl bg-slate-800 border-2 border-slate-700 flex flex-col items-center hover:scale-[1.03] transition-all">
                                 <div class="w-12 h-12 bg-gradient-to-tr from-blue-600 to-sky-400 rounded-full flex items-center justify-center text-3xl mb-1 shadow-md">🤠</div>
-                                <span class="font-extrabold text-sm">Kolt</span>
+                                <span class="font-extrabold text-sm">El-primo</span>
                             </button>
                             <button onclick="selectBrawler('shelly')" id="b-shelly" class="brawler-card-btn p-3 rounded-2xl bg-slate-800 border-2 border-slate-700 flex flex-col items-center hover:scale-[1.03] transition-all">
                                 <div class="w-12 h-12 bg-gradient-to-tr from-purple-600 to-fuchsia-400 rounded-full flex items-center justify-center text-3xl mb-1 shadow-md">👩‍🎤</div>
-                                <span class="font-extrabold text-sm">Shelli</span>
+                                <span class="font-extrabold text-sm">Sentina</span>
                             </button>
                             <button onclick="selectBrawler('primo')" id="b-primo" class="brawler-card-btn p-3 rounded-2xl bg-slate-800 border-2 border-slate-700 flex flex-col items-center hover:scale-[1.03] transition-all">
                                 <div class="w-12 h-12 bg-gradient-to-tr from-red-600 to-orange-500 rounded-full flex items-center justify-center text-3xl mb-1 shadow-md">🤼‍♂️</div>
-                                <span class="font-extrabold text-sm">Primo</span>
+                                <span class="font-extrabold text-sm">Protina</span>
                             </button>
                         </div>
                     </div>
@@ -121,7 +121,7 @@
 
             <!-- Boshqaruv haqida yo'riqnoma -->
             <div class="mt-6 text-center text-xs text-slate-500 border-t border-slate-800 pt-4" id="control-guideline">
-                💻 **Kompyuterda:** Harakatlanish uchun `W, A, S, D` va sichqoncha bilan nishonga olib otish. Ultra kuch uchun **Bo'shliq (Spacebar)** yoki **E** tugmasi.
+                Kompyuterda: Harakatlanish uchun `W, A, S, D` va sichqoncha bilan nishonga olib otish. Ultra kuch uchun Bo'shliq (Spacebar) yoki E tugmasi.
             </div>
         </div>
     </div>
@@ -129,7 +129,7 @@
     <!-- O'YIN TUGASHI EKRANI -->
     <div id="game-over-screen" class="hidden absolute inset-0 bg-slate-950/96 z-50 flex flex-col items-center justify-center p-4 text-white">
         <div class="max-w-md w-full bg-slate-900 border-4 border-red-500 rounded-3xl p-8 text-center shadow-2xl" id="game-over-box">
-            <h2 id="game-result-title" class="text-5xl font-black text-red-500 uppercase tracking-widest mb-4">Mag'lubiyat!</h2>
+            <h2 id="game-result-title" class="text-5xl font-black text-red-500 uppercase tracking-widest mb-4">Defeat!</h2>
             <p id="game-result-desc" class="text-lg text-slate-300 mb-6">Siz 5-o'rinni egalladingiz.</p>
             
             <div class="bg-slate-955 p-4 rounded-2xl mb-6 border border-slate-800 flex justify-around shadow-inner">
@@ -145,7 +145,7 @@
             </div>
 
             <button onclick="resetToMenu()" class="w-full bg-gradient-to-r from-blue-500 to-indigo-600 text-white font-black py-4 px-6 rounded-2xl text-lg uppercase tracking-wider hover:from-blue-400 hover:to-indigo-500 transition-all active:scale-95 shadow-lg">
-                Asosiy Menyu 🏠
+                Asosiy Menyu
             </button>
         </div>
     </div>
